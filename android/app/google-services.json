@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "524526788889",
+    "project_id": "flutter-phone-auth-d6826",
+    "storage_bucket": "flutter-phone-auth-d6826.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:524526788889:android:39a897630d0a475300a588",
+        "android_client_info": {
+          "package_name": "com.example.flutter_phone_auth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8EsYbTT4x66LKhZEPa4r3Z0v8dbDBN0s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
